@@ -1,0 +1,14 @@
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\bin\Debug\net10.0\Csharp-task-manager.exe
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\bin\Debug\net10.0\Csharp-task-manager.deps.json
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\bin\Debug\net10.0\Csharp-task-manager.runtimeconfig.json
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\bin\Debug\net10.0\Csharp-task-manager.dll
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\bin\Debug\net10.0\Csharp-task-manager.pdb
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\Csharp-task-manager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\Csharp-task-manager.AssemblyInfoInputs.cache
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\Csharp-task-manager.AssemblyInfo.cs
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\Csharp-task-manager.csproj.CoreCompileInputs.cache
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\Csharp-task-manager.dll
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\refint\Csharp-task-manager.dll
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\Csharp-task-manager.pdb
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\Csharp-task-manager.genruntimeconfig.cache
+C:\Users\Glenzoz\Personal Projects\Csharp-task-manager\obj\Debug\net10.0\ref\Csharp-task-manager.dll
